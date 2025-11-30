@@ -1,0 +1,103 @@
+{
+	"info": {
+		"_postman_id": "20732362-5d00-4da9-bd30-125573ebc098",
+		"name": "airport gap",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50389246",
+		"_collection_link": "https://soloesunjuego700-2936328.postman.co/workspace/victor_angulo_AA5_EV02~0f843d71-55c7-4351-b57d-93b74fa4d251/collection/50389246-20732362-5d00-4da9-bd30-125573ebc098?action=share&source=collection_link&creator=50389246"
+	},
+	"item": [
+		{
+			"name": "/airportgap",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://airportgap.com/api/airports",
+					"protocol": "https",
+					"host": [
+						"airportgap",
+						"com"
+					],
+					"path": [
+						"api",
+						"airports"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/airportgap",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "PDH9QEVJ6viCFabJAGDPrsFq",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"airport_id\":\"HGU\",\r\n    \"note\":\"this is test note\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://airportgap.com/api/favorites",
+					"protocol": "https",
+					"host": [
+						"airportgap",
+						"com"
+					],
+					"path": [
+						"api",
+						"favorites"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/airport gap",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "PDH9QEVJ6viCFabJAGDPrsFq",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://airportgap.com/api/favorites",
+					"protocol": "https",
+					"host": [
+						"airportgap",
+						"com"
+					],
+					"path": [
+						"api",
+						"favorites"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
